@@ -15,3 +15,8 @@ print(f"Shop: {shop_name}")
 print(f"Drink revenue: ${drink_revenue:.2f}")
 print(f"Pastry revenue: ${pastry_revenue:.2f}")
 print(f"Total revenue: ${total_revenue:.2f}")
+
+# Print the report
+report_path = Path(__file__).with_name("sales_report.txt")
+print("\n--- Sales Report ---")
+print(report_path.read_text(encoding="utf-8"))
