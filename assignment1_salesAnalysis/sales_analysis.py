@@ -20,3 +20,9 @@ print(f"Total revenue: ${total_revenue:.2f}")
 report_path = Path(__file__).with_name("sales_report.txt")
 print("\n--- Sales Report ---")
 print(report_path.read_text(encoding="utf-8"))
+
+# Evaluate the daily revenue target
+if total_revenue >= 500:
+    print("The shop has reached the $500 revenue target.")
+else:
+    print("The shop has not reached the $500 revenue target.")
