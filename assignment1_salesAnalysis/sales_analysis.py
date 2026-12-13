@@ -26,3 +26,21 @@ if total_revenue >= 500:
     print("The shop has reached the $500 revenue target.")
 else:
     print("The shop has not reached the $500 revenue target.")
+
+# Recommendation 1: prioritize drink availability
+print("\n--- Recommendation 1 ---")
+print(f"Drink revenue share: {drink_revenue / total_revenue * 100:.2f}%")
+print(f"Pastry revenue share: {pastry_revenue / total_revenue * 100:.2f}%")
+
+# Recommendation 2: sell 15 additional pastries
+additional_revenue = 15 * price_per_pastry
+print("\n--- Recommendation 2 ---")
+print(f"Additional revenue: ${additional_revenue:.2f}")
+print(f"Projected total: ${total_revenue + additional_revenue:.2f}")
+
+# Recommendation 3: test a price increase, holding quantity constant
+new_drink_price = 4.75
+projected_revenue = drinks_sold * new_drink_price + pastry_revenue
+print("\n--- Recommendation 3 ---")
+print(f"Projected total: ${projected_revenue:.2f}")
+print(f"Revenue increase: ${projected_revenue - total_revenue:.2f}")
