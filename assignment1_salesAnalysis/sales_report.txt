@@ -1,0 +1,25 @@
+Coffee Shop Sales Analysis
+
+Introduction
+
+This analysis evaluates the daily sales performance of Campus Coffee Shop using a simulated dataset. The data contain quantities and selling prices for drinks and pastries. The purpose is to calculate revenue, compare performance with a $500 daily target, and identify potential improvements. These figures are illustrative, not actual Kaggle observations.
+
+Sales Performance
+
+The shop sold 120 drinks at $4.50 each and 45 pastries at $3.00 each. Drink revenue was $540 and pastry revenue was $135, giving total revenue of $675. The shop exceeded its daily target by $175, or 35%. Drinks represented 80% of revenue, while pastries represented 20%. Revenue is not profit because operating costs are unavailable.
+
+Business Recommendations
+
+1. Prioritize drink availability. Drinks account for 80% of total revenue, so management should maintain sufficient beverage ingredients and monitor stockouts. Protecting this revenue source is important, although the data do not identify individual popular drinks.
+
+2. Encourage pastry purchases. Employees could suggest pastries when customers order drinks. Selling 15 additional pastries at $3.00 would generate $45 in extra revenue and increase total revenue to $720, assuming other sales remain unchanged. Management should also consider pastry costs and waste.
+
+3. Test a small drink price increase. Raising the drink price from $4.50 to $4.75 would increase daily revenue to $705 if sales remain at 120 drinks. This represents an additional $30. However, the shop should test customer responses before implementing the change permanently, because higher prices may reduce demand.
+
+Questions for Further Analysis
+
+Which products are most popular? What times of day generate the highest sales? How sensitive are customers to price changes? What are the costs and profit margins of each product? Transaction-level records and cost information would help answer these questions.
+
+Conclusion
+
+The simulated coffee shop exceeded its daily revenue target. Drinks were the main revenue source, while additional pastry sales and a carefully tested price adjustment offer potential growth opportunities. These projections are separate scenarios, not guaranteed outcomes. More real-world data would be needed to confirm the recommendations and evaluate profitability.
